@@ -1,0 +1,14 @@
+{
+    "categories":[
+        {"id": 1, "type": "Locuința"},
+        {"id": 2, "type": "Transport"},
+        {"id": 3, "type": "Alimente"},
+        {"id": 4, "type": "Utilități"},
+        {"id": 5, "type": "Îmbrăcăminte"},
+        {"id": 6, "type": "Educație"},
+        {"id": 7, "type": "Economii"},
+        {"id": 8, "type": "Distracții"},
+        {"id": 9, "type": "Sănătate"},
+        {"id": 10, "type": "Altele"}
+    ]
+}
